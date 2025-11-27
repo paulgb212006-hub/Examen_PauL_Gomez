@@ -1,0 +1,18 @@
+[
+  {
+    "titulo": "Definicion de clase para encriptacion de contraseñas",
+    "descripcion": "Crear una clase donde la contraseña ingresada sea encriptada con algoritmo hash y salt",
+    "estado": "EN_PROGRESO",
+    "prioridad": "ALTA",
+    "proyecto": {"id": 1},
+    "activo": true
+  },
+  {
+    "titulo": "Crear módulo de login",
+    "descripcion": "Implementar autenticación con JWT.",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId":{"id": 2 },
+    "activo": true
+  }
+]

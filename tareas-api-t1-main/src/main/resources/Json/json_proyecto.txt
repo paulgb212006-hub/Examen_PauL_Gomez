@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "Migracion de plataforma Frontend a Angular",
+    "descripcion": "El sistema actual migrara su apartado Frontend al framework Angular",
+    "fechaInicio": "2025-11-12",
+    "fechaFin": "2026-03-18",
+    "usuario": {
+      "id": 2
+    },
+    "activo": true
+  },
+  {
+    "nombre": "Plataforma de Ventas",
+    "descripcion": "Desarrollo de plataforma web para ventas digitales.",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-04-01",
+    "usuario": {
+      "id": 2
+    },
+    "activo": true
+  }
+]
